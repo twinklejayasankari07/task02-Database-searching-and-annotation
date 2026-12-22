@@ -1,0 +1,11 @@
+accession,organism,protein,query_cover,identity,e_value,bit_score,interpretation
+AAX37051.1,synthetic construct,"Hemoglobin beta, partial",100.0,100.000,1.02e-102,301,"Cloned copy of human HBB, identical sequence"
+NP_000509.1,Homo sapiens,Hemoglobin subunit beta (RefSeq),100.0,100.000,1.43e-102,301,The query itself
+XP_018891709.1,Gorilla gorilla gorilla,Hemoglobin subunit beta,100.0,99.320,5.00e-102,300,"Likely ortholog, 1 residue differs"
+1A3N_B,Homo sapiens,"Hemoglobin beta chain, deoxy (PDB)",99.3,100.000,1.03e-101,298,Same human protein as a 3D structure
+XP_002822173.1,Pongo abelii,Hemoglobin subunit beta,100.0,98.639,7.43e-101,296,Likely ortholog (orangutan)
+1HBS_B,Homo sapiens,Hemoglobin S beta chain (PDB),99.3,99.315,1.65e-100,296,"Sickle-cell variant, 1 residue differs"
+P02025.1,Hylobates lar,Hemoglobin subunit beta (Swiss-Prot),99.3,98.630,7.28e-100,294,Likely ortholog (gibbon)
+XP_002754937.1,Callithrix jacchus,Hemoglobin subunit beta,100.0,96.599,1.58e-97,288,Likely ortholog (New World monkey)
+NP_001157900.1,Macaca mulatta,Hemoglobin subunit beta,100.0,94.558,2.05e-97,288,Likely ortholog (rhesus macaque)
+XEF57200.1,Homo sapiens,Hb Monza protein,100.0,86.471,4.05e-97,288,"Human variant, 170 aa, 23 extra residues"

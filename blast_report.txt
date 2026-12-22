@@ -1,0 +1,3871 @@
+RID: JM0TCWA4016	
+Job Title:ref|NP_000509.1|				
+Program: BLASTP 
+Query: hemoglobin subunit beta [Homo sapiens] ID: NP_000509.1(amino acid) Length: 147
+Database: nr All non-redundant GenBank CDS translations+PDB+SwissProt+PIR+PRF excluding environmental samples from WGS projects
+	
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E    Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value  Ident  Len        Accession        
+hemoglobin beta, partial [synthetic construct]                    synthetic co... NA              32630      301    301   100%  1e-102 100.00 148        AAX37051.1       
+hemoglobin beta, partial [synthetic construct]                    synthetic co... NA              32630      301    301   100%  1e-102 100.00 148        AAX29557.1       
+hemoglobin subunit beta [Homo sapiens]                            Homo sapiens    human           9606       301    301   100%  1e-102 100.00 147        NP_000509.1      
+hemoglobin subunit beta [Gorilla gorilla gorilla]                 Gorilla gori... western lowl... 9595       300    300   100%  5e-102 99.32  147        XP_018891709.1   
+beta globin chain variant [Homo sapiens]                          Homo sapiens    human           9606       299    299   100%  5e-102 99.32  147        AAN84548.1       
+beta-globin [Homo sapiens]                                        Homo sapiens    human           9606       299    299   100%  5e-102 99.32  147        ACU56984.1       
+beta globin [Homo sapiens]                                        Homo sapiens    human           9606       299    299   100%  5e-102 99.32  147        AAZ39780.1       
+hemoglobin beta chain [Homo sapiens]                              Homo sapiens    human           9606       299    299   100%  7e-102 99.32  147        AAD19696.1       
+HBB, partial [synthetic construct]                                synthetic co... NA              32630      299    299   100%  7e-102 99.32  147        AKI70610.1       
+HBB, partial [synthetic construct]                                synthetic co... NA              32630      299    299   100%  1e-101 99.32  147        AKI70611.1       
+Chain B, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]                   Homo sapiens    human           9606       298    298   99%   1e-101 100.00 146        1A3N_B           
+hemoglobin subunit beta [Homo sapiens]                            Homo sapiens    human           9606       298    298   100%  1e-101 99.32  147        QBH68124.1       
+HBB, partial [synthetic construct]                                synthetic co... NA              32630      298    298   100%  1e-101 99.32  147        AKI70608.1       
+beta-globin [Homo sapiens]                                        Homo sapiens    human           9606       298    298   100%  1e-101 99.32  147        AAA88054.1       
+Chain B, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       298    298   100%  1e-101 99.32  148        7K4M_B           
+HBB, partial [synthetic construct]                                synthetic co... NA              32630      298    298   100%  2e-101 99.32  147        AKI70609.1       
+Chain B, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       298    298   99%   2e-101 99.32  146        2YRS_B           
+Chain B, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]                   Homo sapiens    human           9606       297    297   99%   3e-101 99.32  146        1A0U_B           
+Chain B, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       297    297   99%   3e-101 99.32  146        4MQG_B           
+Chain B, HEMOGLOBIN (DEOXY) BETA-V67T [Homo sapiens]              Homo sapiens    human           9606       297    297   99%   3e-101 99.32  146        1HDB_B           
+Chain B, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]           Homo sapiens    human           9606       297    297   99%   3e-101 100.00 146        1DXV_B           
+Chain B, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       297    297   99%   3e-101 100.00 145        5E29_B           
+mutant beta-globin [Homo sapiens]                                 Homo sapiens    human           9606       297    297   100%  4e-101 99.32  147        AAL68978.1       
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       297    297   99%   4e-101 99.32  146        1NQP_B           
+Chain B, HEMOGLOBIN BETA CHAIN [Homo sapiens]                     Homo sapiens    human           9606       297    297   99%   4e-101 99.32  146        1K1K_B           
+hemoglobin beta chain variant Hb S-Wake [Homo sapiens]            Homo sapiens    human           9606       296    296   100%  7e-101 98.64  147        AAN11320.1       
+Chain B, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       296    296   99%   7e-101 99.32  146        9AV9_B           
+hemoglobin subunit beta [Pongo abelii]                            Pongo abelii    Sumatran ora... 9601       296    296   100%  7e-101 98.64  147        XP_002822173.1   
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       296    296   99%   8e-101 100.00 145        1Y85_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       296    296   99%   8e-101 98.63  146        1Y22_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       296    296   99%   8e-101 98.63  146        1O1O_B           
+sickle beta-hemoglobin [Homo sapiens]                             Homo sapiens    human           9606       296    296   100%  1e-100 98.64  147        AAA35966.1       
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       296    296   99%   1e-100 98.63  146        1Y35_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       296    296   99%   1e-100 98.63  146        1Y5F_B           
+Chain B, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]                   Homo sapiens    human           9606       296    296   99%   1e-100 98.63  146        1A00_B           
+Chain B, HEMOGLOBIN S (DEOXY) (BETA CHAIN) [Homo sapiens]         Homo sapiens    human           9606       296    296   99%   2e-100 99.32  146        1HBS_B           
+Chain B, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       295    295   99%   2e-100 98.63  146        5SW7_B           
+Chain B, HEMOGLOBIN-BASED BLOOD SUBSTITUTE [Homo sapiens]         Homo sapiens    human           9606       295    295   99%   2e-100 98.63  146        1ABW_B           
+Chain B, HEMOGLOBIN YPSILANTI (CARBONMONOXY) (BETA CHAIN) [Hom... Homo sapiens    human           9606       295    295   99%   2e-100 99.32  146        1CMY_B           
+beta globin chain variant [Homo sapiens]                          Homo sapiens    human           9606       295    295   100%  2e-100 98.64  147        AAK29639.1       
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   2e-100 98.63  146        1Y7C_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   2e-100 98.63  146        1Y45_B           
+Chain B, PROTEIN (HEMOGLOBIN BETA) [Homo sapiens]                 Homo sapiens    human           9606       295    295   99%   3e-100 99.32  146        6HBW_B           
+Chain B, Hemoglobin Beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   3e-100 98.63  146        1O1I_B           
+Chain F, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       295    295   98%   3e-100 100.00 144        5JDO_F           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   3e-100 98.63  146        1Y2Z_B           
+Chain B, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       295    295   99%   3e-100 99.32  146        3QJC_B           
+Chain B, HEMOGLOBIN ROTHSCHILD (DEOXY) (BETA CHAIN) [Homo...      Homo sapiens    human           9606       295    295   99%   3e-100 99.32  146        1HBA_B           
+Chain B, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]           Homo sapiens    human           9606       295    295   98%   3e-100 100.00 145        2HHE_B           
+Chain B, PROTEIN (HEMOGLOBIN) [Homo sapiens]                      Homo sapiens    human           9606       295    295   99%   3e-100 99.32  146        1BUW_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   3e-100 98.63  146        1Y5J_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   3e-100 98.63  146        1Y4R_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   3e-100 98.63  146        1Y4Q_B           
+Chain B, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       295    295   99%   3e-100 99.32  146        3NL7_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   4e-100 98.63  146        1Y4V_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   4e-100 98.63  146        1Y5K_B           
+Chain B, Hemoglobin Beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   4e-100 98.63  146        1O1K_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   4e-100 98.63  146        1Y7Z_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   4e-100 98.63  146        1Y7G_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       295    295   99%   5e-100 98.63  146        1Y31_B           
+hemoglobin beta chain variant [Homo sapiens]                      Homo sapiens    human           9606       294    294   100%  5e-100 99.32  146        ACD39349.1       
+hemoglobin subunit beta [Nomascus leucogenys]                     Nomascus leu... northern whi... 61853      295    295   100%  5e-100 97.96  147        XP_004090697.3   
+Chain B, HEMOGLOBIN [Homo sapiens]                                Homo sapiens    human           9606       294    294   99%   5e-100 99.32  146        1GBV_B           
+hemoglobin subunit beta [Trachypithecus francoisi]                Trachypithec... Francois's l... 54180      294    294   100%  6e-100 97.28  147        XP_033062959.1   
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       294    294   99%   7e-100 98.63  146        1Y7D_B           
+RecName: Full=Hemoglobin subunit beta; AltName:...                Hylobates lar   common gibbon   9580       294    294   99%   7e-100 98.63  146        P02025.1         
+Chain B, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]                   Homo sapiens    human           9606       294    294   99%   7e-100 98.63  146        1A01_B           
+Chain B, hemoglobin [Homo sapiens]                                Homo sapiens    human           9606       294    294   99%   8e-100 97.95  146        1J7W_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       294    294   99%   9e-100 98.63  146        1Y83_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       294    294   99%   9e-100 98.63  146        1RQA_B           
+hemoglobin beta [Pongo pygmaeus]                                  Pongo pygmaeus  Bornean oran... 9600       293    293   99%   1e-99  98.63  146        0404170B         
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       293    293   99%   1e-99  98.63  146        1Y4G_B           
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       293    293   99%   1e-99  98.63  146        1Y4B_B           
+hemoglobin beta [Homo sapiens]                                    Homo sapiens    human           9606       293    293   100%  2e-99  97.96  147        AAR96398.1       
+Chain B, Hemoglobin beta chain [Homo sapiens]                     Homo sapiens    human           9606       293    293   99%   3e-99  97.95  146        1O1P_B           
+hemoglobin subunit beta [Rhinopithecus bieti]                     Rhinopithecu... black snub-n... 61621      293    293   100%  3e-99  96.60  147        XP_017717110.1   
+Chain A, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       293    293   99%   3e-99  97.95  146        9WW1_A           
+Chain C, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       291    291   97%   6e-99  100.00 143        36EB_C           
+Chain B, HEMOGLOBIN [Homo sapiens]                                Homo sapiens    human           9606       291    291   99%   6e-99  98.63  146        1GBU_B           
+RecName: Full=Hemoglobin subunit beta; AltName:...                Semnopithecu... Hanuman langur  88029      291    291   99%   6e-99  97.26  146        P02032.1         
+hemoglobin subunit beta [Chlorocebus sabaeus]                     Chlorocebus ... green monkey    60711      291    291   100%  7e-99  95.92  147        NP_001316847.1   
+PREDICTED: hemoglobin subunit beta [Colobus angolensis palliatus] Colobus ango... NA              336983     291    291   100%  1e-98  95.92  147        XP_011818991.1   
+hemoglobin subunit beta [Rhinopithecus roxellana]                 Rhinopithecu... golden snub-... 61622      290    290   100%  2e-98  95.92  147        XP_010361646.1   
+hemoglobin subunit beta [Erythrocebus patas]                      Erythrocebus... red guenon      9538       290    290   100%  2e-98  95.24  147        AYO89363.1       
+RecName: Full=Hemoglobin subunit beta; AltName:...                Ateles paniscus red-faced bl... 9510       290    290   100%  4e-98  95.92  147        Q6WN22.3         
+hemoglobin subunit beta [Miopithecus talapoin]                    Miopithecus ... talapoin        36231      290    290   100%  4e-98  95.24  147        AYO89367.1       
+RecName: Full=Hemoglobin subunit beta; AltName:...                Ateles geoff... black-handed... 9509       289    289   100%  6e-98  95.92  147        P68232.2         
+hemoglobin subunit beta [Cercocebus atys]                         Cercocebus atys sooty mangabey  9531       289    289   100%  7e-98  95.24  147        NP_001292888.1   
+RecName: Full=Hemoglobin subunit beta; AltName:...                Pithecia pit... white-faced ... 43777      289    289   100%  8e-98  95.92  147        Q6WN27.3         
+RecName: Full=Hemoglobin subunit beta; AltName:...                Lagothrix la... brown woolly... 9519       289    289   100%  8e-98  95.92  147        Q6WN25.3         
+RecName: Full=Hemoglobin subunit beta; AltName:...                Chlorocebus ... grivet monkey   9534       289    289   99%   8e-98  95.89  146        P02028.1         
+hemoglobin subunit beta [Callithrix jacchus]                      Callithrix j... white-tufted... 9483       288    288   100%  2e-97  96.60  147        XP_002754937.1   
+hemoglobin subunit beta [Lophocebus albigena]                     Lophocebus a... gray-cheeked... 75567      288    288   100%  2e-97  95.24  147        AYO89361.1       
+Chain B, Hemoglobin subunit beta [Homo sapiens]                   Homo sapiens    human           9606       288    288   96%   2e-97  100.00 141        5HU6_B           
+hemoglobin subunit beta [Macaca mulatta]                          Macaca mulatta  Rhesus monkey   9544       288    288   100%  2e-97  94.56  147        NP_001157900.1   
+hemoglobin subunit beta [Sapajus apella]                          Sapajus apella  tufted capuchin 9515       288    288   100%  2e-97  95.24  147        XP_032096415.1   
+beta globin (predicted) [Plecturocebus moloch]                    Plecturocebu... red-bellied ... 9523       288    288   100%  3e-97  95.24  147        ACA53486.1       
+hemoglobin subunit beta [Aotus nancymaae]                         Aotus nancymaae Ma's night m... 37293      288    288   100%  3e-97  95.24  147        XP_012312232.1   
+RecName: Full=Hemoglobin subunit beta; AltName:...                Callimico go... Goeldi's mar... 9495       287    287   100%  3e-97  95.24  147        Q6WN21.3         
+Hb Monza protein [Homo sapiens]                                   Homo sapiens    human           9606       288    288   100%  4e-97  86.47  170        XEF57200.1       
+
+Alignments:
+
+>hemoglobin beta, partial [synthetic construct]
+Sequence ID: AAX37051.1 Length: 148
+Range 1: 1 to 147
+
+Score:301 bits(771), Expect:1e-102, 
+Method:Compositional matrix adjust., 
+Identities:147/147(100%), Positives:147/147(100%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin beta, partial [synthetic construct]
+Sequence ID: AAX29557.1 Length: 148
+Range 1: 1 to 147
+
+Score:301 bits(771), Expect:1e-102, 
+Method:Compositional matrix adjust., 
+Identities:147/147(100%), Positives:147/147(100%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Homo sapiens]
+Sequence ID: NP_000509.1 Length: 147
+>hemoglobin subunit beta [Pan paniscus]
+Sequence ID: XP_003819077.1 Length: 147
+>hemoglobin subunit beta [Pan troglodytes]
+Sequence ID: XP_508242.1 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain; Contains: RecName: Full=LVV-hemorphin-7; Contains: RecName: Full=Spinorphin [Homo sapiens]
+Sequence ID: P68871.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Pan paniscus]
+Sequence ID: P68872.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Pan troglodytes]
+Sequence ID: P68873.2 Length: 147
+>Chain B, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1DXT_B Length: 147
+>Chain D, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1DXT_D Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KYE_B Length: 147
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KYE_D Length: 147
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KYE_F Length: 147
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KYE_H Length: 147
+>Chain J, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KYE_J Length: 147
+>Chain L, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KYE_L Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7CUE_B Length: 147
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7CUE_D Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7UD7_B Length: 147
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7UD7_D Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7UD8_B Length: 147
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7UD8_D Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7UF6_B Length: 147
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7UF6_D Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7UF7_B Length: 147
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7UF7_D Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7VDE_B Length: 147
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7VDE_D Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7XGY_B Length: 147
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7XGY_D Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8EGI_B Length: 147
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8EGI_D Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8VYL_B Length: 147
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8VYL_D Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8WJ0_B Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8WJ1_B Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8WJ2_B Length: 147
+>Chain G, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8XMP_G Length: 147
+>Chain G, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8XMQ_G Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8XMW_B Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9FHB_B Length: 147
+>Chain B, Spinorphin [Homo sapiens]
+Sequence ID: 9FMU_B Length: 147
+>Chain B, Spinorphin [Homo sapiens]
+Sequence ID: 9FNO_B Length: 147
+>Chain E, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9HEJ_E Length: 147
+>Chain E, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9HEK_E Length: 147
+>Chain E, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9NB6_E Length: 147
+>Chain E, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9NB8_E Length: 147
+>Chain E, Spinorphin [Homo sapiens]
+Sequence ID: 9TQD_E Length: 147
+>Chain G, Spinorphin [Homo sapiens]
+Sequence ID: 9TQD_G Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9VIB_B Length: 147
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9VIC_B Length: 147
+>hemoglobin beta [synthetic construct]
+Sequence ID: AAX42099.1 Length: 147
+>unnamed protein product, partial [Human ORFeome Gateway entry vector]
+Sequence ID: SJX31880.1 Length: 147
+>beta-globin [Homo sapiens]
+Sequence ID: AAA16334.1 Length: 147
+>beta-globin [Homo sapiens]
+Sequence ID: AAA21100.1 Length: 147
+>beta-globin [Homo sapiens]
+Sequence ID: AAA21101.1 Length: 147 
+Range 1: 1 to 147
+
+Score:301 bits(770), Expect:1e-102, 
+Method:Compositional matrix adjust., 
+Identities:147/147(100%), Positives:147/147(100%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Gorilla gorilla gorilla]
+Sequence ID: XP_018891709.1 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Gorilla gorilla gorilla]
+Sequence ID: P02024.2 Length: 147 
+Range 1: 1 to 147
+
+Score:300 bits(767), Expect:5e-102, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:147/147(100%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>beta globin chain variant [Homo sapiens]
+Sequence ID: AAN84548.1 Length: 147
+Range 1: 1 to 147
+
+Score:299 bits(766), Expect:5e-102, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:147/147(100%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            K+FTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KKFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>beta-globin [Homo sapiens]
+Sequence ID: ACU56984.1 Length: 147
+Range 1: 1 to 147
+
+Score:299 bits(766), Expect:5e-102, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:147/147(100%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFKSFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>beta globin [Homo sapiens]
+Sequence ID: AAZ39780.1 Length: 147
+>beta globin [Homo sapiens]
+Sequence ID: AAZ39781.1 Length: 147
+>beta globin [Homo sapiens]
+Sequence ID: AAZ39782.1 Length: 147
+>beta globin [Homo sapiens]
+Sequence ID: AAZ39783.1 Length: 147
+>beta globin [Homo sapiens]
+Sequence ID: AAZ39784.1 Length: 147 
+Range 1: 1 to 147
+
+Score:299 bits(766), Expect:5e-102, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:147/147(100%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTP+EKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPKEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin beta chain [Homo sapiens]
+Sequence ID: AAD19696.1 Length: 147
+Range 1: 1 to 147
+
+Score:299 bits(766), Expect:7e-102, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:146/147(99%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRF ESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFLESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>HBB, partial [synthetic construct]
+Sequence ID: AKI70610.1 Length: 147
+Range 1: 1 to 147
+
+Score:299 bits(766), Expect:7e-102, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:146/147(99%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPEN RLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENLRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>HBB, partial [synthetic construct]
+Sequence ID: AKI70611.1 Length: 147
+Range 1: 1 to 147
+
+Score:299 bits(765), Expect:1e-101, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:146/147(99%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVL HHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLDHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain B, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A3N_B Length: 146
+>Chain D, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A3N_D Length: 146
+>Chain B, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A3O_B Length: 146
+>Chain D, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A3O_D Length: 146
+>Chain B, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1AJ9_B Length: 146
+>Chain B, PROTEIN (HEMOGLOBIN; BETA CHAIN) [Homo sapiens]
+Sequence ID: 1B86_B Length: 146
+>Chain D, PROTEIN (HEMOGLOBIN; BETA CHAIN) [Homo sapiens]
+Sequence ID: 1B86_D Length: 146
+>Chain B, HEMOGLOBIN THIONVILLE (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1BAB_B Length: 146
+>Chain D, HEMOGLOBIN THIONVILLE (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1BAB_D Length: 146
+>Chain B, HEMOGLOBIN A (CARBONMONOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1BBB_B Length: 146
+>Chain D, HEMOGLOBIN A (CARBONMONOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1BBB_D Length: 146
+>Chain B, HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 1BIJ_B Length: 146
+>Chain D, HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 1BIJ_D Length: 146
+>Chain B, PROTEIN (HEMOGLOBIN BETA CHAIN) [Homo sapiens]
+Sequence ID: 1BZ0_B Length: 146
+>Chain D, PROTEIN (HEMOGLOBIN BETA CHAIN) [Homo sapiens]
+Sequence ID: 1BZ0_D Length: 146
+>Chain B, PROTEIN (HEMOGLOBIN BETA CHAIN) [Homo sapiens]
+Sequence ID: 1BZ1_B Length: 146
+>Chain D, PROTEIN (HEMOGLOBIN BETA CHAIN) [Homo sapiens]
+Sequence ID: 1BZ1_D Length: 146
+>Chain B, PROTEIN (HEMOGLOBIN BETA CHAIN) [Homo sapiens]
+Sequence ID: 1BZZ_B Length: 146
+>Chain D, PROTEIN (HEMOGLOBIN BETA CHAIN) [Homo sapiens]
+Sequence ID: 1BZZ_D Length: 146
+>Chain A, HEMOGLOBIN BETA 4 (DEOXY) [Homo sapiens]
+Sequence ID: 1CBL_A Length: 146
+>Chain B, HEMOGLOBIN BETA 4 (DEOXY) [Homo sapiens]
+Sequence ID: 1CBL_B Length: 146
+>Chain C, HEMOGLOBIN BETA 4 (DEOXY) [Homo sapiens]
+Sequence ID: 1CBL_C Length: 146
+>Chain D, HEMOGLOBIN BETA 4 (DEOXY) [Homo sapiens]
+Sequence ID: 1CBL_D Length: 146
+>Chain A, HEMOGLOBIN BETA 4 (CARBONMONOXY) [Homo sapiens]
+Sequence ID: 1CBM_A Length: 146
+>Chain B, HEMOGLOBIN BETA 4 (CARBONMONOXY) [Homo sapiens]
+Sequence ID: 1CBM_B Length: 146
+>Chain C, HEMOGLOBIN BETA 4 (CARBONMONOXY) [Homo sapiens]
+Sequence ID: 1CBM_C Length: 146
+>Chain D, HEMOGLOBIN BETA 4 (CARBONMONOXY) [Homo sapiens]
+Sequence ID: 1CBM_D Length: 146
+>Chain B, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1CLS_B Length: 146
+>Chain D, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1CLS_D Length: 146
+>Chain B, HEMOGLOBIN (COBALTOUS DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1COH_B Length: 146
+>Chain D, HEMOGLOBIN (COBALTOUS DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1COH_D Length: 146
+>Chain B, HEMOGLOBIN: BETA CHAIN [Homo sapiens]
+Sequence ID: 1DKE_B Length: 146
+>Chain D, HEMOGLOBIN: BETA CHAIN [Homo sapiens]
+Sequence ID: 1DKE_D Length: 146
+>Chain B, HEMOGLOBIN BETA CHAIN [Homo sapiens]
+Sequence ID: 1FN3_B Length: 146
+>Chain D, HEMOGLOBIN BETA CHAIN [Homo sapiens]
+Sequence ID: 1FN3_D Length: 146
+>Chain B, HEMOGLOBIN BETA CHAIN [Homo sapiens]
+Sequence ID: 1G9V_B Length: 146
+>Chain D, HEMOGLOBIN BETA CHAIN [Homo sapiens]
+Sequence ID: 1G9V_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 1GZX_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 1GZX_D Length: 146
+>Chain B, HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 1HAB_B Length: 146
+>Chain D, HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 1HAB_D Length: 146
+>Chain B, HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 1HAC_B Length: 146
+>Chain D, HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 1HAC_D Length: 146
+>Chain B, HEMOGLOBIN A (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HBB_B Length: 146
+>Chain D, HEMOGLOBIN A (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HBB_D Length: 146
+>Chain B, HEMOGLOBIN (CARBONMONOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HCO_B Length: 146
+>Chain B, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HGA_B Length: 146
+>Chain D, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HGA_D Length: 146
+>Chain B, HEMOGLOBIN (AQUO MET) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HGB_B Length: 146
+>Chain D, HEMOGLOBIN (AQUO MET) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HGB_D Length: 146
+>Chain B, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HGC_B Length: 146
+>Chain D, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HGC_D Length: 146
+>Chain B, HEMOGLOBIN A (OXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HHO_B Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1IRD_B Length: 146
+>Chain B, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J3Y_B Length: 146
+>Chain D, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J3Y_D Length: 146
+>Chain F, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J3Y_F Length: 146
+>Chain H, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J3Y_H Length: 146
+>Chain B, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J3Z_B Length: 146
+>Chain D, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J3Z_D Length: 146
+>Chain F, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J3Z_F Length: 146
+>Chain H, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J3Z_H Length: 146
+>Chain B, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J40_B Length: 146
+>Chain D, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J40_D Length: 146
+>Chain F, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J40_F Length: 146
+>Chain H, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J40_H Length: 146
+>Chain B, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J41_B Length: 146
+>Chain D, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J41_D Length: 146
+>Chain F, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J41_F Length: 146
+>Chain H, Hemoglobin beta Chain [Homo sapiens]
+Sequence ID: 1J41_H Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1JY7_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1JY7_D Length: 146
+>Chain Q, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1JY7_Q Length: 146
+>Chain S, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1JY7_S Length: 146
+>Chain V, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1JY7_V Length: 146
+>Chain X, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1JY7_X Length: 146
+>Chain B, hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1K0Y_B Length: 146
+>Chain D, hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1K0Y_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1KD2_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1KD2_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1LFL_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1LFL_D Length: 146
+>Chain Q, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1LFL_Q Length: 146
+>Chain S, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1LFL_S Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1LFQ_B Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1LFT_B Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1LFV_B Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1LFY_B Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1LFZ_B Length: 146
+>Chain B, hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1LJW_B Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1MKO_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1MKO_D Length: 146
+>Chain B, HEMOGLOBIN (FERROUS CARBONMONOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1NIH_B Length: 146
+>Chain D, HEMOGLOBIN (FERROUS CARBONMONOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1NIH_D Length: 146
+>Chain B, PROTEIN (HEMOGLOBIN BETA CHAIN) [Homo sapiens]
+Sequence ID: 1QSH_B Length: 146
+>Chain D, PROTEIN (HEMOGLOBIN BETA CHAIN) [Homo sapiens]
+Sequence ID: 1QSH_D Length: 146
+>Chain B, PROTEIN (HEMOGLOBIN BETA CHAIN) [Homo sapiens]
+Sequence ID: 1QSI_B Length: 146
+>Chain D, PROTEIN (HEMOGLOBIN BETA CHAIN) [Homo sapiens]
+Sequence ID: 1QSI_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1QXD_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1QXD_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1QXE_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1QXE_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1R1X_B Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1R1Y_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1R1Y_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1RPS_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1RPS_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1RQ3_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1RQ3_D Length: 146
+>Chain B, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1RVW_B Length: 146
+>Chain B, HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 1SDK_B Length: 146
+>Chain D, HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 1SDK_D Length: 146
+>Chain B, HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 1SDL_B Length: 146
+>Chain D, HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 1SDL_D Length: 146
+>Chain B, HEMOGLOBIN A (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1THB_B Length: 146
+>Chain D, HEMOGLOBIN A (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1THB_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1UIW_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1UIW_D Length: 146
+>Chain F, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1UIW_F Length: 146
+>Chain H, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1UIW_H Length: 146
+>Chain B, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1VWT_B Length: 146
+>Chain D, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1VWT_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XXT_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XXT_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XY0_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XY0_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XYE_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XYE_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZ2_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZ2_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZ4_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZ4_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZ5_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZ5_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZ7_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZ7_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZU_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZU_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZV_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1XZV_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y09_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y09_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y0A_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y0A_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y0C_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y0C_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y0D_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y0D_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y8W_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y8W_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YDZ_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YDZ_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YH9_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YH9_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YHE_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YHE_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YHR_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YHR_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YZI_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 28OD_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 28OD_D Length: 146
+>Chain B, Hemoglobin beta subunit [Homo sapiens]
+Sequence ID: 2D5Z_B Length: 146
+>Chain D, Hemoglobin beta subunit [Homo sapiens]
+Sequence ID: 2D5Z_D Length: 146
+>Chain B, Hemoglobin beta subunit [Homo sapiens]
+Sequence ID: 2D60_B Length: 146
+>Chain D, Hemoglobin beta subunit [Homo sapiens]
+Sequence ID: 2D60_D Length: 146
+>Chain B, Hemoglobin beta subunit [Homo sapiens]
+Sequence ID: 2DN1_B Length: 146
+>Chain B, Hemoglobin beta subunit [Homo sapiens]
+Sequence ID: 2DN2_B Length: 146
+>Chain D, Hemoglobin beta subunit [Homo sapiens]
+Sequence ID: 2DN2_D Length: 146
+>Chain B, Hemoglobin beta subunit [Homo sapiens]
+Sequence ID: 2DN3_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 2DXM_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 2DXM_D Length: 146
+>Chain B, Hemoglobin beta subunit [Homo sapiens]
+Sequence ID: 2H35_B Length: 146
+>Chain D, Hemoglobin beta subunit [Homo sapiens]
+Sequence ID: 2H35_D Length: 146
+>Chain B, HEMOGLOBIN A (ETHYL ISOCYANIDE) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 2HBC_B Length: 146
+>Chain B, HEMOGLOBIN A (METHYL ISOCYANIDE) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 2HBD_B Length: 146
+>Chain B, HEMOGLOBIN A (N-BUTYL ISOCYANIDE) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 2HBE_B Length: 146
+>Chain B, HEMOGLOBIN A (N-PROPYL ISOCYANIDE) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 2HBF_B Length: 146
+>Chain B, HEMOGLOBIN (CARBONMONOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 2HCO_B Length: 146
+>Chain B, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 2HHB_B Length: 146
+>Chain D, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 2HHB_D Length: 146
+>Chain B, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 2HHD_B Length: 146
+>Chain D, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 2HHD_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 2M6Z_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 2M6Z_D Length: 146
+>Chain B, HEMOGLOBIN SUBUNIT BETA [Homo sapiens]
+Sequence ID: 2W6V_B Length: 146
+>Chain D, HEMOGLOBIN SUBUNIT BETA [Homo sapiens]
+Sequence ID: 2W6V_D Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 37RR_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3B75_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3B75_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3B75_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3B75_H Length: 146
+>Chain T, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3B75_T Length: 146
+>Chain B, Hemoglobin subunit beta [unidentified]
+Sequence ID: 3D17_B Length: 146
+>Chain D, Hemoglobin subunit beta [unidentified]
+Sequence ID: 3D17_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3D7O_B Length: 146
+>Chain B, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 3HHB_B Length: 146
+>Chain D, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 3HHB_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3HXN_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3HXN_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3IC0_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3IC0_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3IC2_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3IC2_D Length: 146
+>Chain C, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3KMF_C Length: 146
+>Chain G, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3KMF_G Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3NMM_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3NMM_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3ODQ_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3ODQ_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3ONZ_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3OO4_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3OO5_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3P5Q_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3QJB_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3QJD_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3QJD_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3R5I_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3R5I_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3SZK_B Length: 146
+>Chain E, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3SZK_E Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3WHM_B Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3WHM_F Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4FC3_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4HHB_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4HHB_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4IJ2_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4IJ2_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4L7Y_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4L7Y_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4M4A_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4M4B_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4MQC_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4MQH_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7N_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7N_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7N_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7N_H Length: 146
+>Chain J, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7N_J Length: 146
+>Chain L, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7N_L Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7O_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7O_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7O_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7O_H Length: 146
+>Chain J, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7O_J Length: 146
+>Chain L, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7O_L Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7P_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7P_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7P_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7P_H Length: 146
+>Chain J, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7P_J Length: 146
+>Chain L, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N7P_L Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4N8T_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4NI0_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4NI1_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4ROL_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4ROL_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4ROM_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4ROM_D Length: 146
+>Chain 1, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4WJG_1 Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4WJG_B Length: 146
+>Chain G, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4WJG_G Length: 146
+>Chain L, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4WJG_L Length: 146
+>Chain Q, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4WJG_Q Length: 146
+>Chain V, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4WJG_V Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4X0L_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4XS0_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5EE4_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5EE4_F Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5HY8_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5HY8_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5HY8_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5HY8_H Length: 146
+>Chain T, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5HY8_T Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5KDQ_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5KDQ_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5KSI_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5KSI_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5KSJ_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5KSJ_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5NI1_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5NI1_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5UCU_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5URC_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5URC_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5VMM_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5VMM_D Length: 146
+>Chain C, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5WOG_C Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5WOG_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5WOH_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5WOH_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2R_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2R_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2R_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2R_H Length: 146
+>Chain J, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2R_J Length: 146
+>Chain L, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2R_L Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2S_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2S_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2S_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2S_H Length: 146
+>Chain J, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2S_J Length: 146
+>Chain L, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2S_L Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2T_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2T_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2T_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2T_H Length: 146
+>Chain J, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2T_J Length: 146
+>Chain L, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2T_L Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2U_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2U_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2U_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2U_H Length: 146
+>Chain J, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2U_J Length: 146
+>Chain L, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5X2U_L Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6BNR_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6BNR_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6BWP_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6BWP_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6BWU_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6DI4_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6DI4_D Length: 146
+>Chain A, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6FQF_A Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6FQF_B Length: 146
+>Chain C, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6FQF_C Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6FQF_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6HK2_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6HK2_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KA9_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KA9_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KA9_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KA9_H Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAE_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAE_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAE_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAE_H Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAH_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAH_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAH_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAH_H Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAI_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAI_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAI_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAI_H Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAS_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAS_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAT_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAT_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAU_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAU_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAV_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAV_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6L5X_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6L5X_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6L5Y_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6L5Y_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6LCW_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6LCW_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6LCW_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6LCW_H Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6LCX_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6LCX_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6LCX_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6LCX_H Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6TB2_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6XD9_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6XD9_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6XDT_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6XDT_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6XE7_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6XE7_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7DY3_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7DY3_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7DY3_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7DY3_H Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7DY4_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7DY4_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7DY4_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7DY4_H Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7JJQ_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7JJQ_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7JXZ_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7JXZ_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7JY0_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7JY0_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7JY1_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7JY1_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7JY3_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7JY3_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7PCF_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7PCH_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7PCH_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7PCQ_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7PCQ_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8DOV_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8DOV_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8DOV_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8DOV_H Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8FDM_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8FDM_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8FDN_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8FDN_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9BCJ_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQO_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQO_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQP_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQP_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQQ_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQQ_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQR_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQR_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQV_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQV_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQW_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQW_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9HBA_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9HBA_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9S4I_B Length: 146
+>hemoglobin beta [Pan paniscus]
+Sequence ID: prf||0907233B Length: 146 
+Range 1: 1 to 146
+
+Score:298 bits(764), Expect:1e-101, 
+Method:Compositional matrix adjust., 
+Identities:146/146(100%), Positives:146/146(100%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit beta [Homo sapiens]
+Sequence ID: QBH68124.1 Length: 147
+>hemoglobin subunit beta [Homo sapiens]
+Sequence ID: QBH68146.1 Length: 147
+>hemoglobin subunit beta [Homo sapiens]
+Sequence ID: QBH68148.1 Length: 147
+>hemoglobin subunit beta [Homo sapiens]
+Sequence ID: QBH68162.1 Length: 147
+>hemoglobin subunit beta [Homo sapiens]
+Sequence ID: QBH68169.1 Length: 147 
+Range 1: 1 to 147
+
+Score:298 bits(764), Expect:1e-101, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:146/147(99%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTP EKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPVEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>HBB, partial [synthetic construct]
+Sequence ID: AKI70608.1 Length: 147
+Range 1: 1 to 147
+
+Score:298 bits(764), Expect:1e-101, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:146/147(99%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRL VVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLPVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>beta-globin [Homo sapiens]
+Sequence ID: AAA88054.1 Length: 147
+>hemoglobin beta subunit variant [Homo sapiens]
+Sequence ID: AAF00489.1 Length: 147 
+Range 1: 1 to 147
+
+Score:298 bits(764), Expect:1e-101, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:146/147(99%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCV AHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVPAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7K4M_B Length: 148
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7K4M_D Length: 148
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7K4M_F Length: 148
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7K4M_H Length: 148
+>Chain J, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7K4M_J Length: 148 
+Range 1: 2 to 148
+
+Score:298 bits(764), Expect:1e-101, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:146/147(99%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTP EKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  2    MVHLTPVEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  61
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  62   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  121
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  122  KEFTPPVQAAYQKVVAGVANALAHKYH  148
+
+
+
+
+>HBB, partial [synthetic construct]
+Sequence ID: AKI70609.1 Length: 147
+Range 1: 1 to 147
+
+Score:298 bits(763), Expect:2e-101, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:146/147(99%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTP AVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPGAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 2YRS_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 2YRS_D Length: 146
+>Chain K, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 2YRS_K Length: 146
+>Chain O, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 2YRS_O Length: 146 
+Range 1: 1 to 146
+
+Score:298 bits(763), Expect:2e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:146/146(100%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            +FTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  QFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A0U_B Length: 146
+>Chain D, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A0U_D Length: 146
+>Chain B, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A0Z_B Length: 146
+>Chain D, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A0Z_D Length: 146
+>Chain B, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1DXU_B Length: 146
+>Chain D, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1DXU_D Length: 146
+>Chain B, DEOXYHEMOGLOBIN [Homo sapiens]
+Sequence ID: 1GLI_B Length: 146
+>Chain D, DEOXYHEMOGLOBIN [Homo sapiens]
+Sequence ID: 1GLI_D Length: 146
+>Chain B, Hemoglobin [Homo sapiens]
+Sequence ID: 1J7S_B Length: 146
+>Chain D, Hemoglobin [Homo sapiens]
+Sequence ID: 1J7S_D Length: 146
+>Chain B, Hemoglobin Beta chain [Homo sapiens]
+Sequence ID: 1O1L_B Length: 146
+>Chain D, Hemoglobin Beta chain [Homo sapiens]
+Sequence ID: 1O1L_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1O1N_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1O1N_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y0T_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y0T_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y0W_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y0W_D Length: 146 
+Range 1: 1 to 146
+
+Score:297 bits(761), Expect:3e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:146/146(100%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4MQG_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 4MQI_B Length: 146 
+Range 1: 1 to 146
+
+Score:297 bits(761), Expect:3e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:146/146(100%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKK+LGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKMLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, HEMOGLOBIN (DEOXY) BETA-V67T [Homo sapiens]
+Sequence ID: 1HDB_B Length: 146
+>Chain D, HEMOGLOBIN (DEOXY) BETA-V67T [Homo sapiens]
+Sequence ID: 1HDB_D Length: 146 
+Range 1: 1 to 146
+
+Score:297 bits(761), Expect:3e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKK LGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKTLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1DXV_B Length: 146
+>Chain D, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1DXV_D Length: 146 
+Range 1: 2 to 146
+
+Score:297 bits(761), Expect:3e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/145(100%), Positives:145/145(100%), Gaps:0/145(0%)
+
+Query  3    HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK  62
+            HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK
+Sbjct  2    HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK  61
+
+Query  63   AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE  122
+            AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE
+Sbjct  62   AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE  121
+
+Query  123  FTPPVQAAYQKVVAGVANALAHKYH  147
+            FTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  122  FTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5E29_B Length: 145
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5E29_D Length: 145
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5JDO_D Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6BB5_B Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6HAL_B Length: 145
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6HAL_D Length: 145
+>Chain BBB, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7AET_BBB Length: 145
+>Chain DDD, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7AET_DDD Length: 145
+>Chain BBB, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7AEU_BBB Length: 145
+>Chain DDD, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7AEU_DDD Length: 145
+>Chain BBB, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7AEV_BBB Length: 145
+>Chain DDD, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7AEV_DDD Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQM_B Length: 145
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQM_D Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQN_B Length: 145
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQN_D Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQS_B Length: 145
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQS_D Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQT_B Length: 145
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQT_D Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQU_B Length: 145
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9CQU_D Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9S3P_B Length: 145
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9S3P_D Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9S4F_B Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9S4J_B Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9S4K_B Length: 145
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9SZW_B Length: 145 
+Range 1: 1 to 145
+
+Score:297 bits(761), Expect:3e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/145(100%), Positives:145/145(100%), Gaps:0/145(0%)
+
+Query  3    HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK  62
+            HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK
+Sbjct  1    HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK  60
+
+Query  63   AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE  122
+            AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE
+Sbjct  61   AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE  120
+
+Query  123  FTPPVQAAYQKVVAGVANALAHKYH  147
+            FTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  FTPPVQAAYQKVVAGVANALAHKYH  145
+
+
+
+
+>mutant beta-globin [Homo sapiens]
+Sequence ID: AAL68978.1 Length: 147
+Range 1: 1 to 147
+
+Score:297 bits(761), Expect:4e-101, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:146/147(99%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLV VLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVRVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1NQP_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1NQP_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YVQ_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YVQ_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YVT_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3DUT_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3DUT_D Length: 146 
+Range 1: 1 to 146
+
+Score:297 bits(760), Expect:4e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:146/146(100%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGG+ALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGKALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, HEMOGLOBIN BETA CHAIN [Homo sapiens]
+Sequence ID: 1K1K_B Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1M9P_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1M9P_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YFF_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YFF_D Length: 146
+>Chain F, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YFF_F Length: 146
+>Chain H, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YFF_H Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3S65_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3S65_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3S66_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAO_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAP_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAQ_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6KAR_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6L5V_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6L5W_B Length: 146 
+Range 1: 1 to 146
+
+Score:297 bits(760), Expect:4e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:146/146(100%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTP+EKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPKEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin beta chain variant Hb S-Wake [Homo sapiens]
+Sequence ID: AAN11320.1 Length: 147
+Range 1: 1 to 147
+
+Score:296 bits(759), Expect:7e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/147(99%), Positives:146/147(99%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTP EKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPVEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVA+ALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVASALAHKYH  147
+
+
+
+
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9AV9_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9AV9_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9AYZ_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9AYZ_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9AYZ_F Length: 146
+>Chain H, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9AYZ_H Length: 146 
+Range 1: 1 to 146
+
+Score:296 bits(759), Expect:7e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTP EKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPAEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit beta [Pongo abelii]
+Sequence ID: XP_002822173.1 Length: 147
+>hemoglobin subunit beta [Hylobates moloch]
+Sequence ID: XP_032022699.1 Length: 147
+>hemoglobin subunit beta [Pongo pygmaeus]
+Sequence ID: XP_054296805.1 Length: 147
+>hemoglobin subunit beta [Symphalangus syndactylus]
+Sequence ID: XP_055138682.1 Length: 147
+>hemoglobin subunit beta [Symphalangus syndactylus]
+Sequence ID: AYO89365.1 Length: 147
+>HBB isoform 1 [Pongo abelii]
+Sequence ID: PNJ24931.1 Length: 147
+>HBB isoform 4 [Pongo abelii]
+Sequence ID: PNJ24933.1 Length: 147
+>TPA: globin A1 [Pongo abelii]
+Sequence ID: SAI82156.1 Length: 147 
+Range 1: 1 to 147
+
+Score:296 bits(759), Expect:7e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/147(99%), Positives:145/147(98%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y85_B Length: 145
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y85_D Length: 145 
+Range 1: 1 to 145
+
+Score:296 bits(759), Expect:8e-101, 
+Method:Compositional matrix adjust., 
+Identities:145/145(100%), Positives:145/145(100%), Gaps:0/145(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKY  146
+            EFTPPVQAAYQKVVAGVANALAHKY
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKY  145
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y22_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y22_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YE0_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YE0_D Length: 146 
+Range 1: 1 to 146
+
+Score:296 bits(759), Expect:8e-101, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLL VYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLAVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1O1O_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1O1O_D Length: 146 
+Range 1: 1 to 146
+
+Score:296 bits(758), Expect:8e-101, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:146/146(100%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKK+LGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKLLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>sickle beta-hemoglobin [Homo sapiens]
+Sequence ID: AAA35966.1 Length: 147
+>unnamed protein product [Homo sapiens]
+Sequence ID: CAA23759.1 Length: 147 
+Range 1: 1 to 147
+
+Score:296 bits(758), Expect:1e-100, 
+Method:Compositional matrix adjust., 
+Identities:145/147(99%), Positives:145/147(98%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTP EKSAVTA WGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPVEKSAVTAXWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y35_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y35_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YE2_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YE2_D Length: 146 
+Range 1: 1 to 146
+
+Score:296 bits(757), Expect:1e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:146/146(100%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVV+PWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVFPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y5F_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y5F_D Length: 146 
+Range 1: 1 to 146
+
+Score:296 bits(757), Expect:1e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDK HVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKAHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A00_B Length: 146
+>Chain D, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A00_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y46_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y46_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YEQ_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YEQ_D Length: 146 
+Range 1: 1 to 146
+
+Score:296 bits(757), Expect:1e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:146/146(100%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYP+TQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPYTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, HEMOGLOBIN S (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HBS_B Length: 146
+>Chain D, HEMOGLOBIN S (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HBS_D Length: 146
+>Chain F, HEMOGLOBIN S (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HBS_F Length: 146
+>Chain H, HEMOGLOBIN S (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HBS_H Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1NEJ_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1NEJ_D Length: 146
+>Chain B, HEMOGLOBIN S (DEOXY), BETA CHAIN [Homo sapiens]
+Sequence ID: 2HBS_B Length: 146
+>Chain D, HEMOGLOBIN S (DEOXY), BETA CHAIN [Homo sapiens]
+Sequence ID: 2HBS_D Length: 146
+>Chain F, HEMOGLOBIN S (DEOXY), BETA CHAIN [Homo sapiens]
+Sequence ID: 2HBS_F Length: 146
+>Chain H, HEMOGLOBIN S (DEOXY), BETA CHAIN [Homo sapiens]
+Sequence ID: 2HBS_H Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3W4U_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3W4U_D Length: 146
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3W4U_F Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5E6E_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5E83_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5E83_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5U3I_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5U3I_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5UFJ_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5UFJ_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7UVB_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 7UVB_D Length: 146 
+Range 1: 1 to 146
+
+Score:296 bits(757), Expect:2e-100, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTP EKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPVEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5SW7_B Length: 146
+Range 1: 1 to 146
+
+Score:295 bits(756), Expect:2e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNL GTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLDGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, HEMOGLOBIN-BASED BLOOD SUBSTITUTE [Homo sapiens]
+Sequence ID: 1ABW_B Length: 146
+>Chain D, HEMOGLOBIN-BASED BLOOD SUBSTITUTE [Homo sapiens]
+Sequence ID: 1ABW_D Length: 146
+>Chain B, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1ABY_B Length: 146
+>Chain D, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1ABY_D Length: 146
+>Chain B, PROTEIN (DEOXYHEMOGLOBIN (BETA CHAIN)) [Homo sapiens]
+Sequence ID: 1C7B_B Length: 146
+>Chain D, PROTEIN (DEOXYHEMOGLOBIN (BETA CHAIN)) [Homo sapiens]
+Sequence ID: 1C7B_D Length: 146
+>Chain B, PROTEIN (DEOXYHEMOGLOBIN (BETA CHAIN)) [Homo sapiens]
+Sequence ID: 1C7C_B Length: 146
+>Chain D, PROTEIN (DEOXYHEMOGLOBIN (BETA CHAIN)) [Homo sapiens]
+Sequence ID: 1C7C_D Length: 146
+>Chain B, PROTEIN (DEOXYHEMOGLOBIN (BETA CHAIN)) [Homo sapiens]
+Sequence ID: 1C7D_B Length: 146
+>Chain D, PROTEIN (DEOXYHEMOGLOBIN (BETA CHAIN)) [Homo sapiens]
+Sequence ID: 1C7D_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(756), Expect:2e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLG VLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGKVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, HEMOGLOBIN YPSILANTI (CARBONMONOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1CMY_B Length: 146
+>Chain D, HEMOGLOBIN YPSILANTI (CARBONMONOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1CMY_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(756), Expect:2e-100, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHV PENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVYPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>beta globin chain variant [Homo sapiens]
+Sequence ID: AAK29639.1 Length: 147
+Range 1: 1 to 147
+
+Score:295 bits(756), Expect:2e-100, 
+Method:Compositional matrix adjust., 
+Identities:145/147(99%), Positives:145/147(98%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCV AHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVPAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFT PVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTQPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y7C_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y7C_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YIH_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YIH_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(755), Expect:2e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVD ENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDAENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y45_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y45_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YEN_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YEN_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(755), Expect:2e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVY WTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYAWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, PROTEIN (HEMOGLOBIN BETA) [Homo sapiens]
+Sequence ID: 6HBW_B Length: 146
+>Chain D, PROTEIN (HEMOGLOBIN BETA) [Homo sapiens]
+Sequence ID: 6HBW_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(755), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTP EKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPWEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin Beta chain [Homo sapiens]
+Sequence ID: 1O1I_B Length: 146
+>Chain B, Hemoglobin Beta chain [Homo sapiens]
+Sequence ID: 1O1J_B Length: 146
+>Chain D, Hemoglobin Beta chain [Homo sapiens]
+Sequence ID: 1O1J_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(755), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRL GNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLWGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain F, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5JDO_F Length: 144
+Range 1: 1 to 144
+
+Score:295 bits(755), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/144(100%), Positives:144/144(100%), Gaps:0/144(0%)
+
+Query  3    HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK  62
+            HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK
+Sbjct  1    HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK  60
+
+Query  63   AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE  122
+            AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE
+Sbjct  61   AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE  120
+
+Query  123  FTPPVQAAYQKVVAGVANALAHKY  146
+            FTPPVQAAYQKVVAGVANALAHKY
+Sbjct  121  FTPPVQAAYQKVVAGVANALAHKY  144
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y2Z_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y2Z_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(755), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLV YPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVGYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3QJC_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3QJE_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3QJE_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(755), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KA GKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KALGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, HEMOGLOBIN ROTHSCHILD (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HBA_B Length: 146
+>Chain D, HEMOGLOBIN ROTHSCHILD (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1HBA_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(755), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYP TQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPRTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 2HHE_B Length: 145
+>Chain D, HEMOGLOBIN (DEOXY) (BETA CHAIN) [Homo sapiens]
+Sequence ID: 2HHE_D Length: 145 
+Range 1: 2 to 145
+
+Score:295 bits(755), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/144(100%), Positives:144/144(100%), Gaps:0/144(0%)
+
+Query  4    LTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKA  63
+            LTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKA
+Sbjct  2    LTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKA  61
+
+Query  64   HGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEF  123
+            HGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEF
+Sbjct  62   HGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEF  121
+
+Query  124  TPPVQAAYQKVVAGVANALAHKYH  147
+            TPPVQAAYQKVVAGVANALAHKYH
+Sbjct  122  TPPVQAAYQKVVAGVANALAHKYH  145
+
+
+
+
+>Chain B, PROTEIN (HEMOGLOBIN) [Homo sapiens]
+Sequence ID: 1BUW_B Length: 146
+>Chain D, PROTEIN (HEMOGLOBIN) [Homo sapiens]
+Sequence ID: 1BUW_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1RQ4_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1RQ4_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3WCP_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3WCP_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6NQ5_B Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8FDK_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8FDK_D Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8FDL_B Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 8FDL_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(755), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELH DKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHXDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y5J_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y5J_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YGF_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YGF_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(755), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKL VDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLAVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4R_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4R_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(754), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFES GDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESAGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4Q_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4Q_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(754), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRF ESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFAESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 3NL7_B Length: 146
+Range 1: 1 to 146
+
+Score:295 bits(754), Expect:3e-100, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KA GKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAWGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4V_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4V_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(754), Expect:4e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELH DKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHADKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y5K_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y5K_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(754), Expect:4e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHV PENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVAPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin Beta chain [Homo sapiens]
+Sequence ID: 1O1K_B Length: 146
+>Chain D, Hemoglobin Beta chain [Homo sapiens]
+Sequence ID: 1O1K_D Length: 146
+>Chain B, Hemoglobin Beta chain [Homo sapiens]
+Sequence ID: 1O1M_B Length: 146
+>Chain D, Hemoglobin Beta chain [Homo sapiens]
+Sequence ID: 1O1M_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(754), Expect:4e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKK LGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKWLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y7Z_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y7Z_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(754), Expect:4e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLG VLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGAVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y7G_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y7G_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(754), Expect:4e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPE FRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPEAFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y31_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y31_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YE1_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YE1_D Length: 146 
+Range 1: 1 to 146
+
+Score:295 bits(754), Expect:5e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVV PWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVAPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin beta chain variant [Homo sapiens]
+Sequence ID: ACD39349.1 Length: 146
+Range 1: 1 to 146
+
+Score:294 bits(753), Expect:5e-100, 
+Method:Compositional matrix adjust., 
+Identities:146/147(99%), Positives:146/147(99%), Gaps:1/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVG EALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVG-EALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  59
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  60   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  119
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  120  KEFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit beta [Nomascus leucogenys]
+Sequence ID: XP_004090697.3 Length: 147
+Range 1: 1 to 147
+
+Score:295 bits(754), Expect:5e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/147(98%), Positives:144/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKV VDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVKVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain B, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1GBV_B Length: 146
+>Chain D, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1GBV_D Length: 146 
+Range 1: 1 to 146
+
+Score:294 bits(753), Expect:5e-100, 
+Method:Compositional matrix adjust., 
+Identities:145/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLV VLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVGVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit beta [Trachypithecus francoisi]
+Sequence ID: XP_033062959.1 Length: 147
+>hypothetical protein H8957_001875 [Semnopithecus entellus]
+Sequence ID: KAL4695937.1 Length: 147 
+Range 1: 1 to 147
+
+Score:294 bits(753), Expect:6e-100, 
+Method:Compositional matrix adjust., 
+Identities:143/147(97%), Positives:145/147(98%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y7D_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y7D_D Length: 146 
+Range 1: 1 to 146
+
+Score:294 bits(752), Expect:7e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVD ENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDGENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Hylobates lar]
+Sequence ID: P02025.1 Length: 146
+Range 1: 1 to 146
+
+Score:294 bits(752), Expect:7e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:144/146(98%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPQVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A01_B Length: 146
+>Chain D, HEMOGLOBIN (BETA CHAIN) [Homo sapiens]
+Sequence ID: 1A01_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4F_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4F_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YEO_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YEO_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YIE_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YIE_D Length: 146 
+Range 1: 1 to 146
+
+Score:294 bits(752), Expect:7e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYP TQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPATQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, hemoglobin [Homo sapiens]
+Sequence ID: 1J7W_B Length: 146
+>Chain D, hemoglobin [Homo sapiens]
+Sequence ID: 1J7W_D Length: 146
+>Chain B, Hemoglobin [Homo sapiens]
+Sequence ID: 1J7Y_B Length: 146
+>Chain D, Hemoglobin [Homo sapiens]
+Sequence ID: 1J7Y_D Length: 146
+>Chain B, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1QI8_B Length: 146
+>Chain D, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1QI8_D Length: 146
+>Chain B, HUMAN HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 2W72_B Length: 146
+>Chain D, HUMAN HEMOGLOBIN A [Homo sapiens]
+Sequence ID: 2W72_D Length: 146 
+Range 1: 1 to 146
+
+Score:294 bits(752), Expect:8e-100, 
+Method:Compositional matrix adjust., 
+Identities:143/146(98%), Positives:144/146(98%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEA GRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEAYGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KA GKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAQGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y83_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y83_D Length: 146 
+Range 1: 1 to 146
+
+Score:294 bits(752), Expect:9e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHK H
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKGH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1RQA_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1RQA_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4P_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4P_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YEV_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YEV_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YGD_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YGD_D Length: 146 
+Range 1: 1 to 146
+
+Score:294 bits(752), Expect:9e-100, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYP TQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPETQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin beta [Pongo pygmaeus]
+Sequence ID: prf||0404170B Length: 146
+Range 1: 1 to 146
+
+Score:293 bits(751), Expect:1e-99, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:144/146(98%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFAKLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPQVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4G_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4G_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YEU_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YEU_D Length: 146 
+Range 1: 1 to 146
+
+Score:293 bits(751), Expect:1e-99, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYP TQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPGTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4B_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1Y4B_D Length: 146
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YG5_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1YG5_D Length: 146 
+Range 1: 1 to 146
+
+Score:293 bits(751), Expect:1e-99, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:145/146(99%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYP TQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPHTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin beta [Homo sapiens]
+Sequence ID: AAR96398.1 Length: 147
+Range 1: 1 to 147
+
+Score:293 bits(750), Expect:2e-99, 
+Method:Compositional matrix adjust., 
+Identities:144/147(98%), Positives:144/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQR FESFGDL TPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRLFESFGDLFTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDG AHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGPAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain B, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1O1P_B Length: 146
+>Chain D, Hemoglobin beta chain [Homo sapiens]
+Sequence ID: 1O1P_D Length: 146 
+Range 1: 1 to 146
+
+Score:293 bits(749), Expect:3e-99, 
+Method:Compositional matrix adjust., 
+Identities:143/146(98%), Positives:144/146(98%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELH DKLHVDPENFRLLG VLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHADKLHVDPENFRLLGKVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit beta [Rhinopithecus bieti]
+Sequence ID: XP_017717110.1 Length: 147
+>hypothetical protein H8959_003391 [Pygathrix nigripes]
+Sequence ID: KAL4697693.1 Length: 147
+>hypothetical protein H8958_014829 [Nasalis larvatus]
+Sequence ID: KAL4830105.1 Length: 147 
+Range 1: 1 to 147
+
+Score:293 bits(749), Expect:3e-99, 
+Method:Compositional matrix adjust., 
+Identities:142/147(97%), Positives:145/147(98%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTP+EK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPDEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain A, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9WW1_A Length: 146
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9WW1_B Length: 146
+>Chain C, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9WW1_C Length: 146
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 9WW1_D Length: 146 
+Range 1: 1 to 146
+
+Score:293 bits(749), Expect:3e-99, 
+Method:Compositional matrix adjust., 
+Identities:143/146(98%), Positives:144/146(98%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            +HLTPEEKSAVTALW KVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    MHLTPEEKSAVTALWAKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLA HFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAIHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>Chain C, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 36EB_C Length: 143
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6NBC_B Length: 143
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6NBC_D Length: 143
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6NBD_B Length: 143
+>Chain D, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 6NBD_D Length: 143 
+Range 1: 1 to 143
+
+Score:291 bits(746), Expect:6e-99, 
+Method:Compositional matrix adjust., 
+Identities:143/143(100%), Positives:143/143(100%), Gaps:0/143(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAH  144
+            EFTPPVQAAYQKVVAGVANALAH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAH  143
+
+
+
+
+>Chain B, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1GBU_B Length: 146
+>Chain D, HEMOGLOBIN [Homo sapiens]
+Sequence ID: 1GBU_D Length: 146 
+Range 1: 1 to 146
+
+Score:291 bits(746), Expect:6e-99, 
+Method:Compositional matrix adjust., 
+Identities:144/146(99%), Positives:144/146(98%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV
+Sbjct  1    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFATLSELH DKLHVDPENFRLLGNVLV VLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHADKLHVDPENFRLLGNVLVGVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPPVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Semnopithecus entellus]
+Sequence ID: P02032.1 Length: 146
+Range 1: 1 to 146
+
+Score:291 bits(746), Expect:6e-99, 
+Method:Compositional matrix adjust., 
+Identities:142/146(97%), Positives:144/146(98%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPKV
+Sbjct  1    VHLTPEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPQVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit beta [Chlorocebus sabaeus]
+Sequence ID: NP_001316847.1 Length: 147
+>hemoglobin subunit beta [Cercopithecus wolfi]
+Sequence ID: AYO89371.1 Length: 147 
+Range 1: 1 to 147
+
+Score:291 bits(746), Expect:7e-99, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:144/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEK+AVT LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPEEKTAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>PREDICTED: hemoglobin subunit beta [Colobus angolensis palliatus]
+Sequence ID: XP_011818991.1 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Colobus polykomos]
+Sequence ID: P19885.2 Length: 147 
+Range 1: 1 to 147
+
+Score:291 bits(745), Expect:1e-98, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:145/147(98%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTP+EK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPDEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Rhinopithecus roxellana]
+Sequence ID: XP_010361646.1 Length: 147
+Range 1: 1 to 147
+
+Score:290 bits(743), Expect:2e-98, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:144/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTP+EK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGN K
+Sbjct  1    MVHLTPDEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNAK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Erythrocebus patas]
+Sequence ID: AYO89363.1 Length: 147
+>hemoglobin subunit beta [Allenopithecus nigroviridis]
+Sequence ID: AYO89366.1 Length: 147 
+Range 1: 1 to 147
+
+Score:290 bits(742), Expect:2e-98, 
+Method:Compositional matrix adjust., 
+Identities:140/147(95%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEK+AVT LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPEEKTAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGL HLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLTHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Ateles paniscus]
+Sequence ID: Q6WN22.3 Length: 147
+>beta globin [Ateles paniscus]
+Sequence ID: AAQ18225.1 Length: 147 
+Range 1: 1 to 147
+
+Score:290 bits(741), Expect:4e-98, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEKSAVT LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTGEEKSAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +QAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQLQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Miopithecus talapoin]
+Sequence ID: AYO89367.1 Length: 147
+Range 1: 1 to 147
+
+Score:290 bits(741), Expect:4e-98, 
+Method:Compositional matrix adjust., 
+Identities:140/147(95%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEK+AVT LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPEEKNAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGL HLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLTHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Ateles geoffroyi]
+Sequence ID: P68232.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Ateles belzebuth]
+Sequence ID: P68234.2 Length: 147 
+Range 1: 1 to 147
+
+Score:289 bits(740), Expect:6e-98, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMSNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP +QAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQLQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Cercocebus atys]
+Sequence ID: NP_001292888.1 Length: 147
+>hemoglobin subunit beta [Macaca nemestrina]
+Sequence ID: XP_011717123.1 Length: 147
+>hemoglobin subunit beta [Macaca fascicularis]
+Sequence ID: XP_045227322.1 Length: 147
+>hemoglobin subunit beta [Macaca thibetana thibetana]
+Sequence ID: XP_050612465.1 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Macaca fuscata fuscata]
+Sequence ID: P68222.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Macaca fascicularis]
+Sequence ID: P68223.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Macaca arctoides]
+Sequence ID: P68224.2 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Macaca nemestrina]
+Sequence ID: P68225.2 Length: 147
+>Hemoglobin beta chain [Macaca mulatta]
+Sequence ID: EHH23170.1 Length: 147
+>beta hemoglobin [Cercocebus atys]
+Sequence ID: ACS94047.1 Length: 147
+>Hemoglobin beta chain [Macaca fascicularis]
+Sequence ID: EHH56523.1 Length: 147
+>unnamed protein product [Macaca fascicularis]
+Sequence ID: BAE88663.1 Length: 147
+>TPA: globin A1 [Macaca mulatta]
+Sequence ID: SAI82170.1 Length: 147 
+Range 1: 1 to 147
+
+Score:289 bits(739), Expect:7e-98, 
+Method:Compositional matrix adjust., 
+Identities:140/147(95%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEK+AVT LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPEEKNAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGL HLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLNHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Pithecia pithecia]
+Sequence ID: Q6WN27.3 Length: 147
+>beta globin [Pithecia pithecia]
+Sequence ID: AAQ18220.1 Length: 147
+>hemoglobin subunit beta [Pithecia pithecia]
+Sequence ID: AYO89364.1 Length: 147 
+Range 1: 1 to 147
+
+Score:289 bits(739), Expect:8e-98, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Lagothrix lagotricha]
+Sequence ID: Q6WN25.3 Length: 147
+>beta globin [Lagothrix lagotricha]
+Sequence ID: AAQ18222.1 Length: 147
+>hemoglobin subunit beta [Lagothrix lagotricha]
+Sequence ID: AYO89370.1 Length: 147 
+Range 1: 1 to 147
+
+Score:289 bits(739), Expect:8e-98, 
+Method:Compositional matrix adjust., 
+Identities:141/147(96%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLSTPDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSTPDAVMSNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Chlorocebus aethiops]
+Sequence ID: P02028.1 Length: 146
+>hemoglobin beta [Chlorocebus aethiops]
+Sequence ID: prf||731485B Length: 146 
+Range 1: 1 to 146
+
+Score:289 bits(739), Expect:8e-98, 
+Method:Compositional matrix adjust., 
+Identities:140/146(96%), Positives:143/146(97%), Gaps:0/146(0%)
+
+Query  2    VHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKV  61
+            VHLTPEEK+AVT LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVMGNPKV
+Sbjct  1    VHLTPEEKTAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMGNPKV  60
+
+Query  62   KAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGK  121
+            KAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFGK
+Sbjct  61   KAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFGK  120
+
+Query  122  EFTPPVQAAYQKVVAGVANALAHKYH  147
+            EFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  EFTPQVQAAYQKVVAGVANALAHKYH  146
+
+
+
+
+>hemoglobin subunit beta [Callithrix jacchus]
+Sequence ID: XP_002754937.1 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Callithrix jacchus]
+Sequence ID: Q6WN28.3 Length: 147
+>beta globin [Callithrix jacchus]
+Sequence ID: AAQ18219.1 Length: 147
+>beta globin (predicted) [Callithrix jacchus]
+Sequence ID: ABZ80298.1 Length: 147
+>TPA: globin A1 [Callithrix jacchus]
+Sequence ID: SAI82178.1 Length: 147 
+Range 1: 1 to 147
+
+Score:288 bits(737), Expect:2e-97, 
+Method:Compositional matrix adjust., 
+Identities:142/147(97%), Positives:142/147(96%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVM NPK
+Sbjct  1    MVHLTGEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGL HLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLTHLDNLKGTFAHLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPVVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Lophocebus albigena]
+Sequence ID: AYO89361.1 Length: 147
+Range 1: 1 to 147
+
+Score:288 bits(737), Expect:2e-97, 
+Method:Compositional matrix adjust., 
+Identities:140/147(95%), Positives:144/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLS+P AVMGNPK
+Sbjct  1    MVHLTPEEKNAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSSPAAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Chain B, Hemoglobin subunit beta [Homo sapiens]
+Sequence ID: 5HU6_B Length: 141
+Range 1: 1 to 141
+
+Score:288 bits(736), Expect:2e-97, 
+Method:Compositional matrix adjust., 
+Identities:141/141(100%), Positives:141/141(100%), Gaps:0/141(0%)
+
+Query  3    HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK  62
+            HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK
+Sbjct  1    HLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVK  60
+
+Query  63   AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE  122
+            AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE
+Sbjct  61   AHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKE  120
+
+Query  123  FTPPVQAAYQKVVAGVANALA  143
+            FTPPVQAAYQKVVAGVANALA
+Sbjct  121  FTPPVQAAYQKVVAGVANALA  141
+
+
+
+
+>hemoglobin subunit beta [Macaca mulatta]
+Sequence ID: NP_001157900.1 Length: 147
+>PREDICTED: hemoglobin subunit beta isoform X2 [Mandrillus leucophaeus]
+Sequence ID: XP_011830557.1 Length: 147
+>PREDICTED: hemoglobin subunit beta isoform X2 [Mandrillus leucophaeus]
+Sequence ID: XP_011830558.1 Length: 147
+>beta hemoglobin [Macaca mulatta]
+Sequence ID: ACS94046.1 Length: 147 
+Range 1: 1 to 147
+
+Score:288 bits(736), Expect:2e-97, 
+Method:Compositional matrix adjust., 
+Identities:139/147(95%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEK+AVT LWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLS+PDAVMGNPK
+Sbjct  1    MVHLTPEEKTAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSSPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGL HLDNLKGTFA LSELHCDKLHVDPENF+LLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLNHLDNLKGTFAQLSELHCDKLHVDPENFKLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Sapajus apella]
+Sequence ID: XP_032096415.1 Length: 147
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Sapajus apella]
+Sequence ID: P67821.3 Length: 147
+>beta globin [Sapajus apella]
+Sequence ID: AAQ18223.1 Length: 147 
+Range 1: 1 to 147
+
+Score:288 bits(736), Expect:2e-97, 
+Method:Compositional matrix adjust., 
+Identities:140/147(95%), Positives:141/147(95%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEKSAVT LWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLSTPDAVM NPK
+Sbjct  1    MVHLTAEEKSAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSTPDAVMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGL HLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLTHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>beta globin (predicted) [Plecturocebus moloch]
+Sequence ID: ACA53486.1 Length: 147
+>hemoglobin subunit beta [Plecturocebus moloch]
+Sequence ID: AYO89369.1 Length: 147 
+Range 1: 1 to 147
+
+Score:288 bits(736), Expect:3e-97, 
+Method:Compositional matrix adjust., 
+Identities:140/147(95%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT +EK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVM NPK
+Sbjct  1    MVHLTGDEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>hemoglobin subunit beta [Aotus nancymaae]
+Sequence ID: XP_012312232.1 Length: 147
+>hemoglobin subunit beta [Aotus nancymaae]
+Sequence ID: AYO89362.1 Length: 147 
+Range 1: 1 to 147
+
+Score:288 bits(736), Expect:3e-97, 
+Method:Compositional matrix adjust., 
+Identities:140/147(95%), Positives:143/147(97%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEK+AVTALWGKVNVDEVGGEALGRLLVVYPWTQRFF+SFGDLS+PDAVM NPK
+Sbjct  1    MVHLTGEEKAAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFDSFGDLSSPDAVMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGLAHLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPQVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>RecName: Full=Hemoglobin subunit beta; AltName: Full=Beta-globin; AltName: Full=Hemoglobin beta chain [Callimico goeldii]
+Sequence ID: Q6WN21.3 Length: 147
+>beta globin [Callimico goeldii]
+Sequence ID: AAQ18226.1 Length: 147 
+Range 1: 1 to 147
+
+Score:287 bits(735), Expect:3e-97, 
+Method:Compositional matrix adjust., 
+Identities:140/147(95%), Positives:141/147(95%), Gaps:0/147(0%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLT EEKSAVT LWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLS+PDAVM NPK
+Sbjct  1    MVHLTGEEKSAVTTLWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSSPDAVMNNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+            VKAHGKKVLGAFSDGL HLDNLKGTFA LSELHCDKLHVDPENFRLLGNVLVCVLAHHFG
+Sbjct  61   VKAHGKKVLGAFSDGLTHLDNLKGTFAQLSELHCDKLHVDPENFRLLGNVLVCVLAHHFG  120
+
+Query  121  KEFTPPVQAAYQKVVAGVANALAHKYH  147
+            KEFTP VQAAYQKVVAGVANALAHKYH
+Sbjct  121  KEFTPTVQAAYQKVVAGVANALAHKYH  147
+
+
+
+
+>Hb Monza protein [Homo sapiens]
+Sequence ID: XEF57200.1 Length: 170
+Range 1: 1 to 170
+
+Score:288 bits(737), Expect:4e-97, 
+Method:Compositional matrix adjust., 
+Identities:147/170(86%), Positives:147/170(86%), Gaps:23/170(13%)
+
+Query  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+            MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK
+Sbjct  1    MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK  60
+
+Query  61   VKAHGKKVLGAFSDGLAHLDN-----------------------LKGTFATLSELHCDKL  97
+            VKAHGKKVLGAFSDGLAHLDN                       LKGTFATLSELHCDKL
+Sbjct  61   VKAHGKKVLGAFSDGLAHLDNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKL  120
+
+Query  98   HVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH  147
+            HVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH
+Sbjct  121  HVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH  170
+
+
+
+
+		
+
+
