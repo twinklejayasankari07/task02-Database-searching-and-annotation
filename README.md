@@ -33,4 +33,4 @@ Repeat the BLAST search with the settings above. `python3 make.py` rebuilds the 
 - `annotation_table.csv`: best matches
 - `JJCSF3N3014-Alignment-HitTable.csv`: BLAST hit table
 - `make.py`: rebuilds the annotation table
-- `blast_report.txt`: TO ADD (BLAST results page, Download All, Text)
+- `blast_report.txt`: search parameters recorded
