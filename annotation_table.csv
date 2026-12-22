@@ -1,9 +1,0 @@
-accession,organism,description,query_cover,identity,e_value,bit_score
-NP_000509.1,Homo sapiens,Haemoglobin beta,100.0,100.000,1.43e-102,301
-XP_018891709.1,Gorilla gorilla,Haemoglobin beta (predicted),100.0,99.320,5.00e-102,300
-1A3N_B,Homo sapiens,Haemoglobin beta (PDB structure),99.3,100.000,1.03e-101,298
-XP_002822173.1,Pongo abelii,Haemoglobin beta (predicted),100.0,98.639,7.43e-101,296
-1HBS_B,Homo sapiens,Sickle-cell haemoglobin beta (PDB),99.3,99.315,1.65e-100,296
-P02025.1,Hylobates lar,Haemoglobin beta,99.3,98.630,7.28e-100,294
-P02032.1,Semnopithecus entellus,Haemoglobin beta,99.3,97.260,5.99e-99,291
-XEF57200.1,TO CHECK,TO CHECK,100.0,86.471,4.05e-97,288
